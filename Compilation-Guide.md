@@ -25,18 +25,20 @@ git checkout v1.4.0
 ```
 
 ## Configure
-* For headless, as user:
-  * `./configure`
-* For GUI, as user:
-  * `./configure --enable-gui`
+For headless, as user:
+* `./configure`
+
+For GUI, as user:
+* `./configure --enable-gui`
 
 ## Make
-* For GUI and headless, as user:
-  * `make`
+For GUI and headless, as user:
+* `make`
 
 ## Install
 
-* For headless, as root:
-  * `cp src/spectrecoind /usr/local/bin/`
-* For GUI, as root:
-  * `cp src/spectre /usr/local/bin/`
+For headless, as root:
+* `cp src/spectrecoind /usr/local/bin/`
+
+For GUI, as root:
+* `cp src/spectre /usr/local/bin/`
