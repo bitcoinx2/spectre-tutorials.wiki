@@ -31,7 +31,7 @@ git checkout v1.4.0
   * `./configure --enable-gui`
 
 ## Make
-* For GUI or headless, as user:
+* For GUI and headless, as user:
   * `make`
 
 ## Install
