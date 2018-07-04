@@ -1,0 +1,42 @@
+Note: Please don't try to install third-party libraries on your Linux system manually. You should always use the package manager if possible.
+
+# Dependencies
+
+## Debian 9 "Stretch"
+
+For GUI and headless, as root: 
+* `apt-get install git autoconf libtool pkg-config g++ lib{ssl,event,z,boost{,-{system,chrono,filesystem,program-options,thread,iostreams}},cap,seccomp}-dev make`
+
+For GUI (additionally), as root: 
+* `apt-get install qtbase5-dev libqt5webchannel5-dev qtwebengine5-dev qttools5-dev-tools qt5-default`
+
+
+# Building
+
+## Setup
+For GUI and headless, as user:
+```
+mkdir ~/build
+cd ~/build
+git clone https://github.com/spectrecoin/spectre spectrecoin
+cd spectrecoin
+git checkout v1.4.0
+./autogen.sh
+```
+
+## Configure
+* For headless, as user:
+  * `./configure`
+* For GUI, as user:
+  * `./configure --enable-gui`
+
+## Make
+* For GUI or headless, as user:
+  * `make`
+
+## Install
+
+* For headless, as root:
+  * `cp src/spectrecoind /usr/local/bin/`
+* For GUI, as root:
+  * `cp src/spectre /usr/local/bin/`
