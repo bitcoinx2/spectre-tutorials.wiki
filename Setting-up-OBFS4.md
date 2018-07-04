@@ -20,11 +20,11 @@
 
 # Preparation
 
-1. Download the SpectreCoin wallet: https://github.com/spectrecoin/Spectrecoin/releases
+1. Download the SpectreCoin wallet: https://github.com/spectrecoin/spectre/releases
 
 2. Start the SpectreCoin wallet once, to initialize the data directory.
 
-3. Go to the data directory. (See https://github.com/bitcoinx2/spectre/wiki/Overview#data-directory).
+3. Go to the data directory.
 
 4. Go to the subfolder "tor" and create a new text file called "torrc" (right click -> new text file).
 
