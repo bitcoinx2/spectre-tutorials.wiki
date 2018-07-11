@@ -41,4 +41,4 @@ For headless, as root:
 * `cp src/spectrecoind /usr/local/bin/`
 
 For GUI, as root:
-* `cp src/spectre /usr/local/bin/`
+* `cp src/spectre /usr/local/bin/spectrecoin`
