@@ -20,7 +20,7 @@ mkdir ~/build
 cd ~/build
 git clone https://github.com/spectrecoin/spectre spectrecoin
 cd spectrecoin
-git checkout a4eb026
+git checkout ac72a75
 ./autogen.sh
 ```
 
