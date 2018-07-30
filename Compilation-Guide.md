@@ -2,7 +2,7 @@
 
 # Dependencies
 
-## Debian 9 "Stretch"
+## Debian 9 "Stretch", Ubuntu 18.04 LTS
 
 For GUI and headless, as root: 
 * `apt-get install --no-install-recommends git autoconf automake libtool pkg-config g++ lib{ssl,event,z,boost{,-{system,chrono,filesystem,program-options,thread,iostreams}},cap,seccomp}-dev make`
